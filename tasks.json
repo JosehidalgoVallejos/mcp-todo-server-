@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Preparar entrega Redes I",
+    "description": "Revisar diagramas de topología antes de entregar",
+    "priority": "alta",
+    "completed": false,
+    "created_at": "2026-08-10T14:00:00+00:00"
+  },
+  {
+    "id": 2,
+    "name": "Repasar Contabilidad I",
+    "description": "Repasar práctica de asientos de ajuste",
+    "priority": "media",
+    "completed": false,
+    "created_at": "2026-08-11T09:30:00+00:00"
+  }
+]
